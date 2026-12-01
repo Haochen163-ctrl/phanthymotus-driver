@@ -1,5 +1,28 @@
 # PR #426 field handover — 2026-12-01
 
+## Offline follow-up: existing acquisition takes priority
+
+The operator confirmed the robot is not connected for this development round.
+No further site connection or deployment is part of this offline follow-up.
+The team marked #580 as superseded by someone else's camera implementation.
+Retain this branch's camera patch as a fallback candidate; do not replace the
+existing acquisition until its actual source/configuration has been inspected.
+
+Driver #588 HEAD `a77be93dd07c48f531f0a561e1029f9b613a9a94`, authored in
+OCEAN12138-ocean/phanthymotus-driver, provides a relevant existing relay:
+`three_view_card.py` forwards each complete ALOHA CompressedImage unchanged.
+It preserves capture provenance when present, but does not generate identity,
+device binding or reopen sessions. This alone does not establish that it is
+the implementation referenced by the team's status message. The underlying
+ALOHA JPEG producer is absent from inspected Driver main; its contract remains
+unverified. Do not invent missing metadata in this relay.
+
+Main repository `perception/tools/capture_preflight.py` now checks the four
+observed RGB/VOP topics and generates a candidate RGB-only rig only when
+current identities, original-frame matches and timing meet explicit diagnostic
+budgets. See the main processor documentation for the exact command and limits.
+This is a command-line subscriber, not another canvas metadata card.
+
 ## Current evidence and boundaries
 
 The Windows workspace originally contained no repository or uncommitted work.
