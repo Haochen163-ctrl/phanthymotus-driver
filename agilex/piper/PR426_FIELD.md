@@ -15,7 +15,31 @@ two capture sessions. The selected camera-only #580 patch supplies #426's
 existing contract. Original single-camera defaults remain opt-in and unchanged.
 Do not treat historical CAMERA_LIVE.md deployment records as this run's evidence.
 
-## Read-only site inventory
+## Executed offline regression evidence
+
+- Native amd64 Linux temporary container: camera unittest suite 15/15 passed;
+  PiPER unified interface suite 67/67 passed. Hardware was replaced by the
+  suites' existing fakes; no CAN or V4L2 devices were mounted.
+- #426 checkout plus added VOP provenance test: cross-view, VOP and depth
+  suites 173/173 passed in the existing local ARM64 emulated jp511 test image.
+  This tests software behavior, not TensorRT engine loading or live inference.
+- Windows cross-view and VOP tests: 81/81 passed. Initial Windows full run
+  had 171 passed and one missing-PyYAML import failure; the complete container
+  rerun above resolved that environment limitation.
+- Fresh ARM64 emulated DDS check: two independent Python processes, domain
+  187, rmw_fastrtps_cpp, isolated local container network. Subscriber reported
+  publishers=0, received=0 after 12 seconds; publisher reported publishers=1.
+  The historical emulated discovery failure therefore still reproduces in
+  this environment. Native PiPER DDS and Core/Monitor remain untested.
+- Identical native amd64 process probe: subscriber publishers=1, received=1.
+- Driver and main repository diff whitespace checks passed.
+
+Probe implementation: main repository
+`perception/tests/cross_view_dds_process_probe.py`. It sends diagnostic JSON,
+not camera observations. Run sub and pub as separate processes after sourcing
+the actual ROS setup, with identical domain/RMW/profile environment.
+
+## Read-only site inventory commands
 
 After reconnecting from a machine on the site network:
 
