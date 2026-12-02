@@ -1,0 +1,43 @@
+--- a/realsense2_camera/src/ros_sensor.cpp
++++ b/realsense2_camera/src/ros_sensor.cpp
+@@ -13,6 +13,7 @@
+ // limitations under the License.
+ 
+ #include <ros_sensor.h>
++#include "motus_capture.h"
+ #include <assert.h>
+ 
+ using namespace realsense2_camera;
+@@ -63,6 +64,10 @@
+             stream_index_pair sip{stream_type, stream_index};
+             try
+             {
++                if (motus_capture::enabled() && stream_type == RS2_STREAM_COLOR)
++                    motus_capture::registry().receive(
++                        {frame.get_profile().unique_id(), frame.get_frame_number(), frame.get_timestamp(), frame.get()},
++                        motus_capture::host_read_ns());
+                 _origin_frame_callback(frame);
+                 if (_frequency_diagnostics.find(sip) != _frequency_diagnostics.end())
+                     _frequency_diagnostics.at(sip).Tick();
+@@ -240,6 +245,10 @@
+         return false;
+     setupErrorCallback();
+     rs2::sensor::open(profiles);
++    if (motus_capture::enabled())
++        for (const auto& p : profiles)
++            if (p.stream_type() == RS2_STREAM_COLOR)
++                motus_capture::registry().open(p.unique_id());
+ 
+     for (auto& profile : profiles)
+     ROS_INFO_STREAM("Open profile: " << ProfilesManager::profile_string(profile));
+@@ -260,6 +269,10 @@
+     if (get_active_streams().size() == 0)
+         return;
+     ROS_INFO_STREAM("Stop Sensor: " << rs2_to_ros(get_info(RS2_CAMERA_INFO_NAME)));
++    if (motus_capture::enabled())
++        for (const auto& p : get_active_streams())
++            if (p.stream_type() == RS2_STREAM_COLOR)
++                motus_capture::registry().close(p.unique_id());
+     _frequency_diagnostics.clear();
+ 
+     try

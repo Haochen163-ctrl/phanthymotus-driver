@@ -1,0 +1,29 @@
+--- a/realsense2_camera/src/base_realsense_node.cpp
++++ b/realsense2_camera/src/base_realsense_node.cpp
+@@ -13,6 +13,7 @@
+ // limitations under the License.
+ 
+ #include "../include/base_realsense_node.h"
++#include "motus_capture.h"
+ #include "assert.h"
+ #include <algorithm>
+ #include <mutex>
+@@ -1071,6 +1072,18 @@
+             if (fillROSImageMsgAndReturnStatus(image_cv_matrix, stream, width, height, stream_format, t, img_msg_ptr.get()))
+             {
+ 
++                if (motus_capture::enabled() && f.get_profile().stream_type() == RS2_STREAM_COLOR)
++                {
++                    motus_capture::Record capture;
++                    if (!motus_capture::registry().find(
++                        {f.get_profile().unique_id(), f.get_frame_number(), f.get_timestamp(), f.get()}, capture))
++                        return; // Filtered, retired, or untracked frame: never fabricate provenance.
++                    auto tag = motus_capture::tag(_dev.get_info(RS2_CAMERA_INFO_SERIAL_NUMBER),
++                                                  img_msg_ptr->header.frame_id, capture);
++                    if (tag.empty()) return;
++                    img_msg_ptr->header.frame_id = tag;
++                    img_msg_ptr->header.stamp = rclcpp::Time(capture.stamp).to_msg();
++                }
+                 // Transfer the unique pointer ownership to the RMW
+                 sensor_msgs::msg::Image *msg_address = img_msg_ptr.get();
+                 image_publisher->publish(std::move(img_msg_ptr));

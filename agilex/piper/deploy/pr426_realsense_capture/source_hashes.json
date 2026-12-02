@@ -1,0 +1,8 @@
+{
+  "ros_sensor.cpp": {
+    "sha256": "1f05d9941faf258fc82c619922cbfda35ad48b247d554094b53d4a2796689fe7"
+  },
+  "base_realsense_node.cpp": {
+    "sha256": "efe295200105b2eb5ed2763555e27c77bfb4da8db7dbd1d9541a927eed7d032a"
+  }
+}
