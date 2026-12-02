@@ -19,4 +19,3 @@ int main() {
  assert(tag("bad|serial","optical",b).empty());
  assert(tag("262522073030","bad|optical",b).empty());
 }
-
