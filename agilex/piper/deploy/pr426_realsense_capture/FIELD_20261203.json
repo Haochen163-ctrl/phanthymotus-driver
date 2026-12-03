@@ -1,0 +1,257 @@
+{
+  "pr588_head": "e7fc129d6e198a1fb792b5e2a74b1ca458483822",
+  "relay": [
+    {
+      "view": "left",
+      "sha256": "c4f9ca1ae3105bab20e30dab64a7f817178a0103ff1abde0a5a27ca5a61be1d6",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937544296875
+    },
+    {
+      "view": "left",
+      "sha256": "bcc0d218efaccbbe6f387bd8c86572a482299c6d90c3a37a05d4656b1a02a8dd",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937580128906
+    },
+    {
+      "view": "right",
+      "sha256": "ed2626422eaed1fa46682e4ce057acc3a93b49c3867f6b5ecb7fdc947f6a5553",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|38|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937643259872
+    },
+    {
+      "view": "left",
+      "sha256": "8f263b975dbd2f3bbbf245970f2e2eea95aa766488d6d72e470b51f680232f72",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937615960938
+    },
+    {
+      "view": "left",
+      "sha256": "0fbac317f177e0a2da34a7e21499c300117356f4bc32eb8da69a5c723177d5ef",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937651792969
+    },
+    {
+      "view": "right",
+      "sha256": "0ecc978a1dcf08f5d674072fb92c2f001dd166fd1cf861e4608b2eb3458d571c",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|39|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937709966176
+    },
+    {
+      "view": "left",
+      "sha256": "4fe70937d36b72fbc8495213ff85193129a7e3a14871eb610b04764bcec6e0eb",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937687625000
+    },
+    {
+      "view": "front",
+      "sha256": "4d27bec7f7b579186c783373f7eb59bb9190e6c081b9fac532a74012befc0143",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937661612061
+    },
+    {
+      "view": "left",
+      "sha256": "ecba9e86e9f03177332ffe025ac789e6db6d00dc0170bf8267aa1c2eac22e549",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937723457031
+    },
+    {
+      "view": "front",
+      "sha256": "e33623be71656dbf08345651cb9b2cc8be0bd8d580d4902e6bfc78e1818a633a",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937694966064
+    },
+    {
+      "view": "right",
+      "sha256": "34eaf83bcddf2d83bb51891adabb13837fdb62db7ad98a8b82bea4d99a0b97ce",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|40|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937776820457
+    },
+    {
+      "view": "front",
+      "sha256": "3e649c96f9b62a0be39f1e2319288e901ff5b4763e31353f8e7a2193b51e5c8b",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937728321777
+    },
+    {
+      "view": "front",
+      "sha256": "7897cb78cff31014ad76aa960657a334714dac778c8fb9bf4a9896c399e0dd8a",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937761677490
+    },
+    {
+      "view": "right",
+      "sha256": "1e5d9f52554eff6e5e5213f91923bc82dfcf6525b8650874f3c4d81237eaad53",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|41|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937843492600
+    },
+    {
+      "view": "front",
+      "sha256": "cb0bfe99fc51e38c5026f5dc833f9040941b845abfbd9275d1e4794b7ca2131f",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937795033203
+    },
+    {
+      "view": "front",
+      "sha256": "d31801b965c05db0c0cfd8b36f2ba7addde1850733c4be1cf63d61fbb58d0d2e",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937828388916
+    },
+    {
+      "view": "right",
+      "sha256": "f839129e2209ed76a3c381e48b7671eae31e318b73dc7c4bb040ac46e61c2b57",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|42|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937910407443
+    },
+    {
+      "view": "right",
+      "sha256": "2de2ef8bb29d13def6164029aa1ec8e16ed1287302f044367f1f3e8fdc255092",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|43|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937977068789
+    },
+    {
+      "state": "running",
+      "views": {
+        "front": {
+          "source_topic": "/camera_f/color/image_raw/compressed",
+          "topic": "/pr426_validation/piper/three_view/front_live",
+          "relayed": 416,
+          "dropped": {},
+          "age_ms": 29
+        },
+        "left": {
+          "source_topic": "/camera_l/color/image_raw/compressed",
+          "topic": "/pr426_validation/piper/three_view/left_wrist_live",
+          "relayed": 420,
+          "dropped": {},
+          "age_ms": 30
+        },
+        "right": {
+          "source_topic": "/pr426_capture/camera_r/color/image_raw/compressed",
+          "topic": "/pr426_validation/piper/three_view/right_wrist_live",
+          "relayed": 210,
+          "dropped": {},
+          "age_ms": 27
+        }
+      }
+    }
+  ],
+  "independent_observer": [
+    {
+      "view": "left",
+      "sha256": "c4f9ca1ae3105bab20e30dab64a7f817178a0103ff1abde0a5a27ca5a61be1d6",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937544296875
+    },
+    {
+      "view": "left",
+      "sha256": "bcc0d218efaccbbe6f387bd8c86572a482299c6d90c3a37a05d4656b1a02a8dd",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937580128906
+    },
+    {
+      "view": "right",
+      "sha256": "ed2626422eaed1fa46682e4ce057acc3a93b49c3867f6b5ecb7fdc947f6a5553",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|38|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937643259872
+    },
+    {
+      "view": "left",
+      "sha256": "8f263b975dbd2f3bbbf245970f2e2eea95aa766488d6d72e470b51f680232f72",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937615960938
+    },
+    {
+      "view": "left",
+      "sha256": "0fbac317f177e0a2da34a7e21499c300117356f4bc32eb8da69a5c723177d5ef",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937651792969
+    },
+    {
+      "view": "right",
+      "sha256": "0ecc978a1dcf08f5d674072fb92c2f001dd166fd1cf861e4608b2eb3458d571c",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|39|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937709966176
+    },
+    {
+      "view": "left",
+      "sha256": "4fe70937d36b72fbc8495213ff85193129a7e3a14871eb610b04764bcec6e0eb",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937687625000
+    },
+    {
+      "view": "front",
+      "sha256": "4d27bec7f7b579186c783373f7eb59bb9190e6c081b9fac532a74012befc0143",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937661612061
+    },
+    {
+      "view": "left",
+      "sha256": "ecba9e86e9f03177332ffe025ac789e6db6d00dc0170bf8267aa1c2eac22e549",
+      "frame_id": "camera_l_color_optical_frame",
+      "stamp_ns": 1796292937723457031
+    },
+    {
+      "view": "front",
+      "sha256": "e33623be71656dbf08345651cb9b2cc8be0bd8d580d4902e6bfc78e1818a633a",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937694966064
+    },
+    {
+      "view": "right",
+      "sha256": "34eaf83bcddf2d83bb51891adabb13837fdb62db7ad98a8b82bea4d99a0b97ce",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|40|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937776820457
+    },
+    {
+      "view": "front",
+      "sha256": "3e649c96f9b62a0be39f1e2319288e901ff5b4763e31353f8e7a2193b51e5c8b",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937728321777
+    },
+    {
+      "view": "front",
+      "sha256": "7897cb78cff31014ad76aa960657a334714dac778c8fb9bf4a9896c399e0dd8a",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937761677490
+    },
+    {
+      "view": "right",
+      "sha256": "1e5d9f52554eff6e5e5213f91923bc82dfcf6525b8650874f3c4d81237eaad53",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|41|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937843492600
+    },
+    {
+      "view": "front",
+      "sha256": "cb0bfe99fc51e38c5026f5dc833f9040941b845abfbd9275d1e4794b7ca2131f",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937795033203
+    },
+    {
+      "view": "front",
+      "sha256": "d31801b965c05db0c0cfd8b36f2ba7addde1850733c4be1cf63d61fbb58d0d2e",
+      "frame_id": "camera_f_color_optical_frame",
+      "stamp_ns": 1796292937828388916
+    },
+    {
+      "view": "right",
+      "sha256": "f839129e2209ed76a3c381e48b7671eae31e318b73dc7c4bb040ac46e61c2b57",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|42|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937910407443
+    },
+    {
+      "view": "right",
+      "sha256": "2de2ef8bb29d13def6164029aa1ec8e16ed1287302f044367f1f3e8fdc255092",
+      "frame_id": "motus.capture/1|realsense_262522071522|camera_r_color_optical_frame|fd686d682d34872bdc2e120458091701|43|host_read|32363235323230373135323200000000",
+      "stamp_ns": 1796292937977068789
+    },
+    {
+      "received": {
+        "left": 420,
+        "right": 210,
+        "front": 416
+      }
+    }
+  ],
+  "native_build_log_sha256": "269958bd3f0e5b82b436134731c5ce05beaaadee81b28fca4a6f024552006b1b"
+}

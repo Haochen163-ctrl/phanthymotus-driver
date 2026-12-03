@@ -1,3 +1,5 @@
+Current follow-up: [2026-12-03 native build and real #588 evidence](FIELD_20261203.md).
+
 # PR426 field acquisition follow-up — 2026-12-02
 
 This record supersedes the earlier offline connectivity statement, not its test boundaries.

@@ -22,7 +22,7 @@
 +                                                  img_msg_ptr->header.frame_id, capture);
 +                    if (tag.empty()) return;
 +                    img_msg_ptr->header.frame_id = tag;
-+                    img_msg_ptr->header.stamp = rclcpp::Time(capture.stamp).to_msg();
++                    img_msg_ptr->header.stamp = rclcpp::Time(capture.stamp);
 +                }
                  // Transfer the unique pointer ownership to the RMW
                  sensor_msgs::msg::Image *msg_address = img_msg_ptr.get();
